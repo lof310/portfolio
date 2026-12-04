@@ -1,0 +1,2458 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leinier - Web Development</title>
+  <meta name="description"
+    content="Websites made to be found. Fast, mobile-first sites. Designed, built and delivered in days, from $5." />
+  <link rel="canonical" href="https://lof310.github.io/mysite" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%234f46e5'/%3E%3Ctext%20x='32'%20y='45'%20font-family='Arial,%20sans-serif'%20font-size='38'%20font-weight='700'%20fill='%23ffffff'%20text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E" />
+  <meta property="og:site_name" content="Leinier - Web Development" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lof310.github.io/mysite" />
+  <meta property="og:title" content="Leinier - Web Development" />
+  <meta property="og:description"
+    content="Websites made to be found. Fast, mobile-first sites. Designed, built and delivered in days, from $5." />
+  <meta property="og:image" content="https://lof310.github.io/mysite/site-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Screenshot of the site hero reading Websites made to be found" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Leinier - Web Development" />
+  <meta name="twitter:description"
+    content="Websites made to be found. Fast, mobile-first sites. Designed, built and delivered in days, from $5." />
+  <meta name="twitter:image" content="https://lof310.github.io/mysite/site-cover.png" />
+  <meta name="twitter:image:alt" content="Screenshot of the site hero reading Websites made to be found" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lof310.github.io/mysite#website",
+        "url": "https://lof310.github.io/mysite",
+        "name": "Leinier Orama - Web Development",
+        "description": "Websites made to be found. Fast, mobile-first sites for businesses and independent professionals — designed, built and delivered in days, from $5.",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://lof310.github.io/mysite#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lof310.github.io/mysite#person",
+        "name": "Leinier Orama",
+        "url": "https://lof310.github.io/mysite",
+        "jobTitle": "Web Developer",
+        "email": "mailto:lof310w@gmail.com",
+        "sameAs": [
+          "https://t.me/lof310"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://lof310.github.io/mysite#service",
+        "name": "Leinier - Web Development",
+        "url": "https://lof310.github.io/mysite",
+        "description": "Website design for businesses and independent professionals.",
+        "provider": { "@id": "https://lof310.github.io/mysite#person" },
+        "areaServed": "Worldwide",
+        "priceRange": "$5-$60+"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://lof310.github.io/mysite#faq",
+        "isPartOf": { "@id": "https://lof310.github.io/mysite#website" },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does it take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A simple site usually takes 2-3 days. Sites with custom pieces are typically finished in under a week, and heavy projects in 2-3 weeks. I always give you a time range before starting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cryptocurrency only: Bitcoin (BTC) or Ethereum (ETH), Bitcoin preferred. The network fee is separate and paid on top of the price shown."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do you deliver?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two .zip files: the built site (HTML, CSS and JS) and its source code, including a README.md with instructions for other developers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I don't like it?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "I show you progress while I build, not only at the end, and I change whatever looks wrong to you. After delivery, new requests are priced separately at a 50% discount."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What about hosting and the domain?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You set both up yourself. I don't provide hosting, manage it, or troubleshoot it."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+
+  <style>html{-webkit-text-size-adjust:100%;scrollbar-color:oklch(32% .04 270) oklch(15% .02 265);scroll-padding-top:5rem}body{overflow-x:clip}.aurora{filter:blur(95px);pointer-events:none;z-index:0;border-radius:100%;animation:4s ease-in-out infinite alternate drift;position:fixed}@keyframes drift{0%{transform:translate(-20%,-15%)scale(1)}to{transform:translate(8%,15%)scale(1.15)}}.grain{z-index:1;pointer-events:none;opacity:.1;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");position:fixed;inset:0}.diff{touch-action:pan-y}.diff:has(.diff-resizer:focus-visible){outline:2px solid var(--color-indigo-400,#818cf8);outline-offset:2px}.letter-stagger{animation:1s cubic-bezier(.34,1.56,.64,1) both letter-bounce;animation-delay:calc(var(--i,0) * 50ms + .5s);display:inline-block}@keyframes letter-bounce{0%{opacity:0;transform:translateY(28px)scale(.85)}60%{opacity:1;transform:translateY(-6px)scale(1.06)}to{opacity:1;transform:translateY(0)scale(1)}}@keyframes track-up{0%{transform:translateY(0)}to{transform:translateY(-50%)}}@keyframes track-down{0%{transform:translateY(-50%)}to{transform:translateY(0)}}@supports (interpolate-size:allow-keywords){details{interpolate-size:allow-keywords}details::details-content{block-size:0;transition:block-size .32s cubic-bezier(.4, 0, .2, 1), content-visibility .32s allow-discrete;overflow:hidden}details[open]::details-content{block-size:auto}@media (prefers-reduced-motion:reduce){details::details-content{transition:none}}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.letter-stagger{animation:none}.section-scroll-anim{opacity:1;animation:none;transform:none}.gl-shimmer{animation:none}.hero-col{animation:none!important}}</style>
+  <script type="module" crossorigin src="/assets/index-Bmz17z_u.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index.css">
+</head>
+
+<body id="top" class="pt lu ph antialiased yb">
+  <a href="#main"
+    class="fga hh jm xs bv ys xi hf vy wy cp if yi ik ld jc">
+    Skip to content
+  </a>
+
+  <!-- Background for body -->
+  <!--<div class="hidden sm:block aurora left-[-10%] top-[-12%] h-[42rem] w-[42rem] bg-indigo-600/5" aria-hidden="true"></div>-->
+  <div class="grain" aria-hidden="true"></div>
+  <!-- End Background for body -->
+
+
+  <!-- Start Header -->
+  <header class="sticky dia yja bda gd ql ai">
+    <nav class="kfa flex yda dba kaa kt kja ym cga"
+      aria-label="Navigation">
+      <a href="#top"
+        class="block rounded gga km ko uh wd ad sa ja">
+        Leinier - Web Development
+      </a>
+
+      <button type="button"
+        class="hs-collapse-toggle ifa jv hha kt om oz ph uh mc ad sa ja fca"
+        aria-expanded="false" aria-controls="navbar-menu" aria-label="Toggle navigation"
+        data-hs-collapse="#navbar-menu">
+        <svg class="hs-collapse-open:hidden eha" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" x2="21" y1="6" y2="6" />
+          <line x1="3" x2="21" y1="12" y2="12" />
+          <line x1="3" x2="21" y1="18" y2="18" />
+        </svg>
+        <svg class="hs-collapse-open:block hidden eha" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />&Arr
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+      <div id="navbar-menu"
+        class="hs-collapse hidden oy vk aja yf vs ease-out gea fq wz xfa">
+        <div class="flex hda kha dja zx yk hea zfa">
+          <a class="nav-link rounded oja ye uh dd ad sa ja aga dga"
+            href="#services">Services</a>
+          <a class="nav-link rounded oja ye uh dd ad sa ja aga dga"
+            href="#pricing">Pricing</a>
+          <a class="nav-link rounded oja ye uh dd ad sa ja aga dga"
+            href="#faq">FAQ</a>
+          <a href="#contact"
+            class="sia jv wda kt pz ro vga oja hga dp baa va sc qf ad sa ia tfa sfa vz gca">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- End Header -->
+
+  <!-- Start Main -->
+  <main tabindex="-1" id="main">
+
+    <!-- Start Hero Section -->
+    <section
+      class="relative isolate flex vb kt om vk wa">
+      <!-- Start Hero Background -->
+      <div class="pointer-events-none absolute afa rx" inert aria-hidden="true">
+        <!-- Start Hero Gradient Background -->
+        <div
+          class="absolute mda dia raa haa wh yh tt ci zca">
+        </div>
+        <div class="absolute nda lga qaa wca tt fi zca"></div>
+        <div
+          class="absolute afa a bb g">
+        </div>
+
+        <div class="absolute saa dia uja mia xl fp io"></div>
+        <div class="absolute saa eda uja rha zl fp fl io">
+        </div>
+        <!-- End Hero Gradient Background -->
+
+        <!-- Start Hero Background Animation -->
+        <div class="absolute afa flex kt om vk ez gq">
+          <div class="relative ee zd uf">
+            <div
+              class="grid pga iha kv ev oha uk d an vda">
+
+              <!-- Start Container #1 -->
+              <div class="hero-col flex hda wc" data-loop
+                data-animation="track-up 54s linear -6s infinite">
+                <div class="flex bea hda nha bja vda ffa" data-loop-content>
+
+                  <!-- Card #1 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt pea">
+                      <div
+                        class="grid gha mg oz ci iga laa bl">
+                        AI</div>
+                      <div>
+                        <p class="hga dp lp">Welcome back</p>
+                        <p class="gy we">Sign in to continue</p>
+                      </div>
+                    </div>
+                    <div class="uia dy">
+                      <div>
+                        <p class="nia fy dp uppercase lo ue">Email
+                        </p>
+                        <div
+                          class="flex cka kt oz border gd pl uga gy ue">
+                          lof310w@example.com</div>
+                      </div>
+                      <div>
+                        <p class="nia fy dp uppercase lo ue">Password
+                        </p>
+                        <div
+                          class="flex cka kt rk oz border gd pl uga gy ue">
+                          <span class="uj">********</span>
+                          <span class="fy dp uppercase bl">Show</span>
+                        </div>
+                      </div>
+                      <div
+                        class="flex cka kt om oz qo gy dp baa">
+                        Sign in</div>
+                      <p class="jy fy ue">Forgot password?</p>
+                    </div>
+                  </div>
+
+                  <!-- Card #2 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="fy dp uppercase lo ue">Live analytics
+                      </p>
+                      <span
+                        class="flex kt kha tt ah ija wga fy dp kj">
+                        <span class="cea gc tt tl"></span>
+                        Live
+                      </span>
+                    </div>
+                    <p class="tia lea laa ko">24,806</p>
+                    <p class="rga gy we">Sessions this week <span
+                        class="dp kj">+18.2%</span></p>
+                    <div class="uia flex jia uaa kha">
+                      <div class="tea iha qz xg"></div>
+                      <div class="vea iha qz xg"></div>
+                      <div class="uea iha qz xg"></div>
+                      <div class="xea iha qz yg"></div>
+                      <div class="wea iha qz yg"></div>
+                      <div class="yea iha qz zg"></div>
+                      <div class="zea iha qz tl"></div>
+                    </div>
+                    <div class="uia grid ev lha">
+                      <div class="oz ol vha">
+                        <p class="hga laa">98.4%</p>
+                        <p class="fy ue">Uptime</p>
+                      </div>
+                      <div class="oz ol vha">
+                        <p class="hga laa">1.2s</p>
+                        <p class="fy ue">Avg. load</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card #3 -->
+                  <div class="rz border gd ku hka dca">
+                    <p class="hga dp">Preferences</p>
+                    <div class="tia dy">
+                      <div class="flex kt rk">
+                        <span class="gy af">Dark mode</span>
+                        <div class="relative aka lka tt qo">
+                          <div class="absolute zba jga dha tt yca"></div>
+                        </div>
+                      </div>
+                      <div class="flex kt rk">
+                        <span class="gy af">Notifications</span>
+                        <div class="relative aka lka tt qo">
+                          <div class="absolute zba jga dha tt yca"></div>
+                        </div>
+                      </div>
+                      <div class="flex kt rk">
+                        <span class="gy af">Auto-save</span>
+                        <div class="relative aka lka tt bg">
+                          <div class="absolute lda jga dha tt yca"></div>
+                        </div>
+                      </div>
+                      <div class="flex kt rk">
+                        <span class="gy af">Analytics</span>
+                        <div class="relative aka lka tt qo">
+                          <div class="absolute zba jga dha tt yca"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card #4 -->
+                  <div class="rz border gd zr gka dca">
+                    <div class="flex kt oea">
+                      <span class="bha tt so"></span>
+                      <span class="bha tt gi"></span>
+                      <span class="bha tt wj"></span>
+                      <span class="pia maa zz se">bash</span>
+                    </div>
+                    <div class="tia jca maa fy sk">
+                      <p><span class="lj">$</span> <span class="af">npm run
+                          deploy</span></p>
+                      <p class="ue">Building for production...</p>
+                      <p class="ue">Optimizing 42 assets...</p>
+                      <p class="ue">Uploading to edge network...</p>
+                      <p class="ria"><span class="lj">Done in 2.4s</span></p>
+                    </div>
+                  </div>
+
+                  <!-- Card #5 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="hga dp">Recent activity</p>
+                      <span class="fy ue">Live</span>
+                    </div>
+                    <ul class="tia lca">
+                      <li class="flex pea">
+                        <div class="sga cea bea tt tl"></div>
+                        <div class="hfa mga">
+                          <p class="gy cv">Deploy succeeded</p>
+                          <p class="fy ue">2 min ago &middot; production</p>
+                        </div>
+                      </li>
+                      <li class="flex pea">
+                        <div class="sga cea bea tt po"></div>
+                        <div class="hfa mga">
+                          <p class="gy cv">New team member joined</p>
+                          <p class="fy ue">14 min ago &middot; product</p>
+                        </div>
+                      </li>
+                      <li class="flex pea">
+                        <div class="sga cea bea tt ms"></div>
+                        <div class="hfa mga">
+                          <p class="gy cv">SSL certificate renewed</p>
+                          <p class="fy ue">1 hour ago &middot; system</p>
+                        </div>
+                      </li>
+                      <li class="flex pea">
+                        <div class="sga cea bea tt tl"></div>
+                        <div class="hfa mga">
+                          <p class="gy cv">Backup completed</p>
+                          <p class="fy ue">3 hours ago &middot; storage</p>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+
+                </div>
+              </div>
+              <!-- End Container #1 -->
+
+              <!-- Start Container #2 -->
+              <div class="hero-col flex hda wc" data-loop
+                data-animation="track-down 66s linear -18s infinite">
+                <div class="flex bea hda nha bja vda ffa" data-loop-content>
+
+                  <!-- Card #1 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="fy dp uppercase lo bl">Pro plan</p>
+                      <span
+                        class="tt ci ija wga fy dp bl">Popular</span>
+                    </div>
+                    <p class="sia kea laa">$29<span
+                        class="iga dv ue">/mo</span></p>
+                    <ul class="tia cy gy ye">
+                      <li class="flex kt oea">
+                        <svg class="dea bea bl" viewBox="0 0 12 12" fill="none"
+                          stroke="currentColor" stroke-width="2.5">
+                          <path d="M2 6l3 3 5-6" />
+                        </svg>
+                        Unlimited projects
+                      </li>
+                      <li class="flex kt oea">
+                        <svg class="dea bea bl" viewBox="0 0 12 12" fill="none"
+                          stroke="currentColor" stroke-width="2.5">
+                          <path d="M2 6l3 3 5-6" />
+                        </svg>
+                        Custom domains
+                      </li>
+                      <li class="flex kt oea">
+                        <svg class="dea bea bl" viewBox="0 0 12 12" fill="none"
+                          stroke="currentColor" stroke-width="2.5">
+                          <path d="M2 6l3 3 5-6" />
+                        </svg>
+                        Priority support
+                      </li>
+                    </ul>
+                    <div
+                      class="uia flex cka kt om oz qo gy dp baa">
+                      Start free trial</div>
+                  </div>
+
+                  <!-- Card #2 -->
+                  <div class="rz border gd ku hka dca">
+                    <p class="hga dp">Storage</p>
+                    <div class="uia flex kt nha">
+                      <svg viewBox="0 0 36 36" class="qfa ny">
+                        <circle cx="18" cy="18" r="15.9" fill="none" stroke="currentColor" stroke-width="3"
+                          class="pe" />
+                        <circle cx="18" cy="18" r="15.9" fill="none" stroke="currentColor" stroke-width="3"
+                          stroke-dasharray="72 100" stroke-linecap="round" class="cl" />
+                      </svg>
+                      <div class="mga">
+                        <p class="kea laa">72%</p>
+                        <p class="fy ue">14.4 GB of 20 GB</p>
+                      </div>
+                    </div>
+                    <div class="tia jca fy">
+                      <div class="flex kt oea">
+                        <span class="cea tt po"></span>
+                        <span class="ye">Documents</span>
+                        <span class="ifa dp">8.2 GB</span>
+                      </div>
+                      <div class="flex kt oea">
+                        <span class="cea tt to"></span>
+                        <span class="ye">Media</span>
+                        <span class="ifa dp">4.6 GB</span>
+                      </div>
+                      <div class="flex kt oea">
+                        <span class="cea tt tl"></span>
+                        <span class="ye">Other</span>
+                        <span class="ifa dp">1.6 GB</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card #3 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="hga dp">March 2026</p>
+                      <div class="flex lha ue">
+                        <span class="iga">&#8249;</span>
+                        <span class="iga">&#8250;</span>
+                      </div>
+                    </div>
+                    <div class="tia grid hv kha jy zz ue">
+                      <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                    </div>
+                    <div class="ria grid hv kha jy fy">
+                      <span class="qe">23</span>
+                      <span class="qe">24</span>
+                      <span class="qe">25</span>
+                      <span class="qe">26</span>
+                      <span class="qe">27</span>
+                      <span class="qe">28</span>
+                      <span class="ye">1</span>
+                      <span class="ye">2</span>
+                      <span class="ye">3</span>
+                      <span class="ye">4</span>
+                      <span class="ye">5</span>
+                      <span class="ye">6</span>
+                      <span class="ye">7</span>
+                      <span class="ye">8</span>
+                      <span class="ye">9</span>
+                      <span class="pz qo wga dp baa">10</span>
+                      <span class="ye">11</span>
+                      <span class="ye">12</span>
+                      <span class="ye">13</span>
+                      <span class="ye">14</span>
+                    </div>
+                  </div>
+
+                  <!-- Card #4 -->
+                  <div class="rz border gd ku hka jy dca">
+                    <p class="hga dp">Verify your email</p>
+                    <p class="ria gy we">We sent a 6-digit code to you@acme.com</p>
+                    <div class="uia flex om oea">
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        4</div>
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        8</div>
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        1</div>
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        5</div>
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        2</div>
+                      <div
+                        class="grid dka kka mg pz border cf hl hga laa un">
+                        9</div>
+                    </div>
+                    <div
+                      class="uia flex cka kt om oz ns gy dp baa">
+                      Verify code</div>
+                    <p class="sia fy ue">Resend in 00:24</p>
+                  </div>
+
+                  <!-- Card #5 -->
+                  <div class="rz border gd ku fka dca">
+                    <div class="flex kt lha oz pl uga oja gy">
+                      <svg class="eea bea ue" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="7" />
+                        <path d="m21 21-4.3-4.3" />
+                      </svg>
+                      <span class="ue">Search commands...</span>
+                      <kbd
+                        class="ifa rounded border gd ku hja zz naa">Cmd
+                        K</kbd>
+                    </div>
+                    <div class="sia by gy">
+                      <div class="flex kt lha rounded ci ija xga bl">
+                        <span class="cv">Deploy project</span>
+                        <span class="ifa zz fz">Enter</span>
+                      </div>
+                      <div class="flex kt lha rounded ija xga ye">
+                        <span>Open settings</span>
+                      </div>
+                      <div class="flex kt lha rounded ija xga ye">
+                        <span>New file</span>
+                      </div>
+                      <div class="flex kt lha rounded ija xga ye">
+                        <span>Toggle theme</span>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              <!-- End Container #2 -->
+
+              <!-- Start Container #3 -->
+              <div class="hero-col hidden hda wc rfa" data-loop
+                data-animation="track-up 46s linear -24s infinite">
+                <div class="flex bea hda nha bja vda ffa" data-loop-content>
+
+                  <!-- Card #1 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt mha">
+                      <div
+                        class="grid nfa mg tt yj ig sj iga laa al aha ne">
+                        LO</div>
+                      <div>
+                        <p class="hga dp lp">Leinier Orama</p>
+                        <p class="gy we">Software Engineer</p>
+                      </div>
+                    </div>
+                    <div class="tia flex kaa oea">
+                      <span class="pz ol tga wga fy ye">HTML</span>
+                      <span class="pz ol tga wga fy ye">CSS</span>
+                      <span class="pz ol tga wga fy ye">JS</span>
+                      <span
+                        class="pz ol tga wga fy ye">React</span>
+                      <span
+                        class="pz ol tga wga fy ye">TailwindCSS</span>
+                    </div>
+                    <div class="tia cy dda gd dja">
+                      <div class="flex kt rk gy">
+                        <span class="we">Experience</span>
+                        <span class="dp">6 years</span>
+                      </div>
+                      <div class="flex kt rk gy">
+                        <span class="we">Location</span>
+                        <span class="dp">Remote</span>
+                      </div>
+                    </div>
+                    <div
+                      class="tia flex cka kt om oz border hd gy dp af">
+                      Download CV</div>
+                  </div>
+
+                  <!-- Card #2 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="hga dp">Onboarding</p>
+                      <span class="fy ue">2 of 5</span>
+                    </div>
+                    <div class="sia zja vk tt ol">
+                      <div class="pga iia tt po"></div>
+                    </div>
+                    <ul class="tia cy">
+                      <li class="flex kt lha gy ue nt">
+                        <span
+                          class="grid eea mg qz qo yz baa">&#10003;</span>
+                        Create account
+                      </li>
+                      <li class="flex kt lha gy ue nt">
+                        <span
+                          class="grid eea mg qz qo yz baa">&#10003;</span>
+                        Verify email
+                      </li>
+                      <li class="flex kt lha gy af">
+                        <span class="eea qz border id"></span>
+                        Configure workspace
+                      </li>
+                      <li class="flex kt lha gy af">
+                        <span class="eea qz border id"></span>
+                        Invite team
+                      </li>
+                      <li class="flex kt lha gy af">
+                        <span class="eea qz border id"></span>
+                        Launch project
+                      </li>
+                    </ul>
+                  </div>
+
+                  <!-- Card #3 -->
+                  <div class="rz border gd ku hka dca">
+                    <p class="hga dp">Upload files</p>
+                    <div
+                      class="tia grid mg oz ada vo hd nl rja">
+                      <svg class="gha se" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" />
+                      </svg>
+                      <p class="sia gy cv ye">Drop files here</p>
+                      <p class="fy ue">or click to browse</p>
+                    </div>
+                    <div class="tia cy">
+                      <div class="flex kt lha pz ol ija xga fy">
+                        <span class="lj">&#10003;</span>
+                        <span class="mga truncate af">report.pdf</span>
+                        <span class="ue">2.4 MB</span>
+                      </div>
+                      <div class="flex kt lha pz ol ija xga fy">
+                        <span class="lj">&#10003;</span>
+                        <span class="mga truncate af">design.fig</span>
+                        <span class="ue">8.1 MB</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Card #4 -->
+                  <div class="rz border gd ku hka dca">
+                    <p class="hga dp">Get in touch</p>
+                    <p class="gy we">We reply within 24 hours.</p>
+                    <div class="uia dy">
+                      <div class="grid ev lha">
+                        <div
+                          class="flex cka kt oz border gd pl uga gy ue">
+                          First name</div>
+                        <div
+                          class="flex cka kt oz border gd pl uga gy ue">
+                          Last name</div>
+                      </div>
+                      <div
+                        class="flex cka kt oz border gd pl uga gy ue">
+                        someone@whatever.com</div>
+                      <div
+                        class="kia oz border gd pl vha gy ue">
+                        How can we help?</div>
+                      <div
+                        class="flex cka kt om oz qo gy dp baa">
+                        Send message</div>
+                    </div>
+                  </div>
+
+                  <!-- Card #5 -->
+                  <div class="rz border gd ku hka dca">
+                    <div class="flex kt rk">
+                      <p class="hga dp">Integrations</p>
+                      <span class="fy ue">12 connected</span>
+                    </div>
+                    <div class="tia grid gv lha">
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        GH</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        VC</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        LN</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        SL</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        FG</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        ST</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        NO</div>
+                      <div
+                        class="grid no mg pz pl fy laa af">
+                        SN</div>
+                    </div>
+                    <div
+                      class="tia flex bka kt om oz border gd fy cv ye">
+                      Add integration</div>
+                  </div>
+
+                </div>
+              </div>
+              <!-- End Container #3 -->
+
+            </div>
+          </div>
+        </div>
+        <!-- End Hero Background Animation -->
+      </div>
+      <!-- End Hero Background -->
+
+      <!-- Start Hero Main Content -->
+      <div class="relative vja kfa bba kja jy cga">
+        <p
+          class="kfa oia jv kt lha tt border qd ah jja nja iga cv kj fa sf">
+          <span class="relative flex bha" aria-hidden="true">
+            <span
+              class="absolute jv pga iha tt tl fz rc"></span>
+            <span class="relative jv bha tt tl"></span>
+          </span>
+          Available for new projects
+        </p>
+        <h1 class="zk laa lp ko bu"
+          aria-label="Websites made to be found">
+          <span
+            class="jt fa aa me aj">Websites</span>
+          <span
+            class="jt fa aa me je">made</span>
+          <span
+            class="jt fa aa tf ke">to</span>
+          <span class="ov cl" data-letter-stagger>be found</span>
+        </h1>
+        <p
+          class="kfa via tda cu ye fa me le ufa">
+          For businesses and independent professionals who need a site that loads fast, gets found, and gives visitors
+          one clear next step.
+        </p>
+        <div
+          class="xia flex hda hp om mha fa me xd jea zx yk iea">
+          <a href="#contact"
+            class="group jv xda kt om lha pz ro lja pja hga dp baa va sc qf ae ad sa ia">
+            Tell me about your project
+            <span aria-hidden="true"
+              class="iconify ef dha bea na sc x n"></span>
+          </a>
+          <a href="#pricing"
+            class="jv xda kt om pz border id lja pja hga dp ph va sc mc ac ad sa ia">
+            View pricing
+          </a>
+        </div>
+      </div>
+      <!-- End Hero Main Content -->
+    </section>
+    <!-- End Hero Section -->
+
+    <!-- Start Services Section -->
+    <section id="services" tabindex="-1"
+      class="kfa eba wt kja aia wha cga sda qda"
+      aria-labelledby="services-heading">
+
+      <div id="services-main" class="grid pha tk um sha kja cga dfa">
+        <!-- ===== Sticky sidebar (cols 1–4) ===== -->
+        <aside class="flex hda pha col op waa yaa qp">
+          <div>
+            <p class="eu dp uppercase lo cl">
+              Services
+            </p>
+            <h2 id="services-heading"
+              class="fu ria bu dp ko ph">
+              What your site could look like
+            </h2>
+            <p class="cu sia ky af">
+              These are the kinds of sites I build most often. They're not screenshots &mdash; each one is rendered
+              in your browser.
+            </p>
+          </div>
+
+          <nav aria-label="Service index">
+            <ol class="flex hda kha">
+              <li><a href="#service-01" data-service-link="service-01"
+                  class="service-link group flex kt mha oz jja yga va fe zb">
+                  <span
+                    class="maa gy cv se va ea">01</span>
+                  <span
+                    class="hga cv we va ba">Landing
+                    pages</span>
+                </a></li>
+              <li><a href="#service-02" data-service-link="service-02"
+                  class="service-link group flex kt mha oz jja yga va fe zb">
+                  <span
+                    class="maa gy cv se va ea">02</span>
+                  <span
+                    class="hga cv we va ba">Business
+                    and marketing sites</span>
+                </a></li>
+              <li><a href="#service-03" data-service-link="service-03"
+                  class="service-link group flex kt mha oz jja yga va fe zb">
+                  <span
+                    class="maa gy cv se va ea">03</span>
+                  <span
+                    class="hga cv we va ba">Content
+                    sites</span>
+                </a></li>
+              <li><a href="#service-04" data-service-link="service-04"
+                  class="service-link group flex kt mha oz jja yga va fe zb">
+                  <span
+                    class="maa gy cv se va ea">04</span>
+                  <span
+                    class="hga cv we va ba">Portfolios
+                    and galleries</span>
+                </a></li>
+              <li><a href="#service-05" data-service-link="service-05"
+                  class="service-link group flex kt mha oz jja yga va fe zb">
+                  <span
+                    class="maa gy cv se va ea">05</span>
+                  <span
+                    class="hga cv we va ba">Venue
+                    and event sites</span>
+                </a></li>
+            </ol>
+          </nav>
+
+          <!-- CTA pinned at column bottom -->
+          <article
+            class="group flex hda nha rz border vo id ku hka m uc qb nk sb">
+            <span
+              class="grid ofa mg rz ci bl aha ng">
+              <span class="iconify rs eha" aria-hidden="true"></span>
+            </span>
+            <div>
+              <h3 class="oca dp ko ph">Something else in mind?</h3>
+              <p class="sga ky hga ye">These five are just to illustrate. I'm
+                not limited to what you see. If it runs in a browser, I can build it.</p>
+            </div>
+            <a href="#contact"
+              class="jv wda iha kt om oea pz ro kja oja hga dp baa va sc qf ad sa ia">
+              Describe your idea
+              <span class="iconify ef dha" aria-hidden="true"></span>
+            </a>
+          </article>
+        </aside>
+
+        <!-- ===== Deck (cols 5–12) ===== -->
+        <div class="flex hda relative pha pp">
+
+          <!-- Card 1 -->
+          <article id="service-01" data-stack-card
+            class="group flex hda rz border gd ku cca m uc pb pk sb waa yaa la qc">
+            <div class="@container relative flex hda vk ku" aria-hidden="true">
+              <div class="flex kda bea kt bda gd ql tba">
+                <span class="flex bea kt bt">
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                </span>
+                <span
+                  class="qv flex ida hfa mga kt truncate tt ag sba qq se">acme.com</span>
+              </div>
+              <div
+                class="relative mga vk na vc ca">
+                <div class="flex pga hda">
+                  <div class="flex bea kt rk uba yba">
+                    <span class="xq laa ko">Acme</span>
+                    <div class="flex kt cz sq ue">
+                      <span>Product</span><span>Pricing</span>
+                      <span class="cj qo qw ax dp baa">Sign
+                        up</span>
+                    </div>
+                  </div>
+                  <div class="flex mga hda kt om uba jy">
+                    <p class="gr laa ip ko">Ship faster with Acme</p>
+                    <p class="wv uq mt ue">Plan, build and launch
+                      without the busywork.</p>
+                    <div class="cw flex kt bz">
+                      <span
+                        class="ej qo tba ix uq dp baa">Get
+                        started free</span>
+                      <span
+                        class="ej border id tba ix uq dp ye">See
+                        how</span>
+                    </div>
+                    <p class="wv pq re">No credit card required</p>
+                  </div>
+                  <div class="grid bea fv bz dda gd uba yba">
+                    <div class="wm border gd zda">
+                      <span class="iconify gh dha cl"></span>
+                      <p class="uv sq dp">Fast setup</p>
+                      <p class="pq lp te">Live in five minutes</p>
+                    </div>
+                    <div class="wm border gd zda">
+                      <span class="iconify jd dha cl"></span>
+                      <p class="uv sq dp">Real analytics</p>
+                      <p class="pq lp te">Know what works</p>
+                    </div>
+                    <div class="wm border gd zda">
+                      <span class="iconify yo dha cl"></span>
+                      <p class="uv sq dp">Team first</p>
+                      <p class="pq lp te">Built for groups</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex mga hda dda gd lu b xc gka">
+              <p class="gy dp uppercase lo cl">Service 01</p>
+              <h3 class="ria cu dp ko ph">Landing pages</h3>
+              <p class="ria pca ky ye">One page with one goal: turn visitors into
+                sign-ups, calls, etc.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article id="service-02" data-stack-card
+            class="group flex hda vk rz border gd ku cca m uc fb pk hb waa yaa la qc">
+            <div class="@container relative flex vr hda vk ku" aria-hidden="true">
+              <div class="flex kda bea kt bda gd ql tba">
+                <span class="flex bea kt bt">
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                </span>
+                <span
+                  class="qv flex ida hfa mga kt truncate tt ag sba qq se">northsideplumbing.com</span>
+              </div>
+              <div
+                class="relative mga vk is bo na vc ca">
+                <div class="flex kt rk bda oi yca uba yba">
+                  <span class="flex kt dt">
+                    <span
+                      class="grid eq mg wm vl sq laa baa">N</span>
+                    <span class="wq laa ko">Northside Plumbing</span>
+                  </span>
+                  <span
+                    class="flex kt az tt vl vw xba rq dp baa uh vs lb">
+                    <span class="iconify ap aq"></span>(555) 014-7788
+                  </span>
+                </div>
+                <div class="grid cc kt cz uba px">
+                  <div>
+                    <p class="pq dp uppercase lo mj">Licensed &amp;
+                      insured</p>
+                    <p class="gba cr laa ip ko">Leaks fixed today, not
+                      next week.</p>
+                    <p class="wv sq mt zn">Upfront pricing and same-day
+                      service across the Northside.</p>
+                    <div class="bw flex kt bz">
+                      <span
+                        class="wm vl ww gx rq dp baa">Request
+                        a quote</span>
+                      <span
+                        class="rq dp mj underline hc">Services</span>
+                    </div>
+                  </div>
+                  <div class="gj border oi yca lz cca">
+                    <p class="uq vn">&#9733;&#9733;&#9733;&#9733;&#9733; <span
+                        class="pq yn">4.9 on Google</span></p>
+                    <p class="gba qq italic mt zn">&ldquo;On time, tidy, fair
+                      price.&rdquo;</p>
+                    <div class="yv flex kaa az">
+                      <span
+                        class="tt oo sw ax oq cv mj">24/7
+                        emergency</span>
+                      <span
+                        class="tt oo sw ax oq cv mj">12
+                        years local</span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="absolute saa eda flex cz dda oi yca uba kx pq zn">
+                  <span class="flex kt az"><span
+                      class="tx tt ul"></span>Drain clearing</span>
+                  <span class="flex kt az"><span
+                      class="tx tt ul"></span>Water heaters</span>
+                  <span class="flex kt az"><span
+                      class="tx tt ul"></span>Repiping</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex mga hda dda gd lu b xc gka">
+              <p class="gy dp uppercase lo cl">Service 02</p>
+              <h3 class="ria cu dp ko ph">Business and marketing sites
+              </h3>
+              <p class="ria pca ky ye">Tell people what you do, prove it, and make
+                hiring you easy.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article id="service-03" data-stack-card
+            class="group flex hda vk rz border gd ku cca m uc ec pk fc waa yaa la qc">
+            <div class="@container relative flex vr hda vk ku" aria-hidden="true">
+              <div class="flex kda bea kt bda gd ql tba">
+                <span class="flex bea kt bt">
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                </span>
+                <span
+                  class="qv flex ida hfa mga kt truncate tt ag sba qq se">fieldnotes.blog</span>
+              </div>
+              <div
+                class="relative mga vk ks kn na vc ca">
+                <div
+                  class="flex nm rk ry ii uba gw mw">
+                  <span class="yy zq laa ko">Fieldnotes.</span>
+                  <span class="hy uppercase uj pn">Issue 42</span>
+                </div>
+                <div
+                  class="flex it bda li uba ix qq pn">
+                  <span
+                    class="bh ki fw dp rn">Essays</span>
+                  <span>Guides</span><span>Interviews</span><span>Archive</span>
+                </div>
+                <div class="grid pf cz uba nx">
+                  <div>
+                    <p class="oq dp uppercase lo rn">Design</p>
+                    <p class="uv yy br laa sm">The quiet power of a
+                      well-set page</p>
+                    <p class="wv rq jp nn">Why readers stay longer when
+                      typography does the heavy lifting.</p>
+                    <p class="wv hy qn">8 min read &middot; Nov 2026</p>
+                  </div>
+                  <div class="gda wi cda li iw">
+                    <div class="gw">
+                      <p class="yy tq dp mt">Notes on slow software</p>
+                      <p class="sv oq qn">5 min read</p>
+                    </div>
+                    <div class="jw">
+                      <p class="yy tq dp mt">A field guide to whitespace</p>
+                      <p class="sv oq qn">6 min read</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex mga hda dda gd lu b xc gka">
+              <p class="gy dp uppercase lo cl">Service 03</p>
+              <h3 class="ria cu dp ko ph">Content sites</h3>
+              <p class="ria pca ky ye">Blogs, docs and magazines built for reading
+                and for search.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article id="service-04" data-stack-card
+            class="group flex hda vk rz border gd ku cca m uc rb pk tb waa yaa la qc">
+            <div class="@container relative flex vr hda vk ku" aria-hidden="true">
+              <div class="flex kda bea kt bda gd ql tba">
+                <span class="flex bea kt bt">
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                </span>
+                <span
+                  class="qv flex ida hfa mga kt truncate tt ag sba qq se">maravoss.photo</span>
+              </div>
+              <div
+                class="relative mga vk yr na vc ca">
+                <div class="flex kt rk uba yba">
+                  <div>
+                    <p class="vq dp ko">Alex Rivers</p>
+                    <p class="hy ue">Photographer & Artist &middot; Lisbon</p>
+                  </div>
+                  <div class="flex az hy">
+                    <span class="tt yca sba bx dp aaa">All</span>
+                    <span class="tt border dk sba bx or">Travel</span>
+                    <span class="tt border dk sba bx or">Studio</span>
+                  </div>
+                </div>
+                <div class="grid gv ct uba">
+
+                  <div class="relative uy sz vk wm">
+                    <div class="absolute afa"
+                      style="background-image: linear-gradient(135deg,#312e81,rgb(14 165 233 / 0.2),#f0abfc), url('photographer.webp'); background-position: 0 0, center">
+                    </div>
+                    <span
+                      class="absolute fk np hy cv sr v">Douro,
+                      2026</span>
+                  </div>
+
+                  <div class="relative ur vk wm">
+                    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                      class="absolute afa pga iha">
+                      <defs>
+                        <linearGradient id="a2-bg" x1="0" y1="0" x2="1" y2="1">
+                          <stop offset="0" stop-color="#f5efe6" />
+                          <stop offset="1" stop-color="#e3d6c1" />
+                        </linearGradient>
+                        <filter id="a2-rough">
+                          <feTurbulence type="fractalNoise" baseFrequency="0.018 0.6" numOctaves="2" result="n" />
+                          <feDisplacementMap in="SourceGraphic" in2="n" scale="7" />
+                        </filter>
+                      </defs>
+                      <rect width="400" height="300" fill="url(#a2-bg)" />
+                      <path filter="url(#a2-rough)" fill="#151515"
+                        d="M40 30 C90 20 150 60 210 90 C280 124 330 130 380 180 L400 210 L360 260 C300 240 260 200 200 170 C130 134 70 130 40 110 Z" />
+                      <path fill="#f5efe6" opacity="0.95"
+                        d="M150 90 C190 96 230 118 250 140 C230 150 200 148 170 136 C150 128 140 110 150 90 Z" />
+                      <path stroke="#b91c1c" stroke-width="2" fill="none" stroke-linecap="round"
+                        d="M20 250 C90 210 150 210 220 230 C300 252 350 240 390 260" />
+                      <circle cx="312" cy="70" r="9" fill="#b91c1c" />
+                      <g stroke="#151515" stroke-width="1.4" stroke-linecap="round">
+                        <path d="M70 210 l14 -6" />
+                        <path d="M82 222 l14 -6" />
+                        <path d="M60 232 l14 -6" />
+                      </g>
+                    </svg>
+                  </div>
+
+                  <!-- 03 · arcs & disc on deep teal -->
+                  <div class="relative ur vk wm">
+                    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                      class="absolute afa pga iha">
+                      <rect width="400" height="300" fill="#0f3b36" />
+                      <g fill="none" stroke-linecap="round">
+                        <path d="M40 200 A120 120 0 0 1 280 200" stroke="#f5efe6" stroke-width="10" />
+                        <path d="M70 200 A90 90 0 0 1 250 200" stroke="#14b8a6" stroke-width="6" />
+                        <path d="M100 200 A60 60 0 0 1 220 200" stroke="#f5efe6" stroke-width="4" />
+                        <path d="M130 200 A30 30 0 0 1 190 200" stroke="#14b8a6" stroke-width="4" />
+                        <path d="M250 262 A70 70 0 0 1 390 262" stroke="#f59e0b" stroke-width="7" />
+                      </g>
+                      <circle cx="310" cy="86" r="30" fill="#f5efe6" />
+                      <circle cx="310" cy="86" r="12" fill="#b45309" />
+                      <rect x="330" y="150" width="14" height="90" fill="#f5efe6" />
+                      <g fill="#f5efe6">
+                        <circle cx="60" cy="250" r="4" />
+                        <circle cx="90" cy="260" r="3" />
+                        <circle cx="120" cy="252" r="5" />
+                      </g>
+                    </svg>
+                  </div>
+
+                  <div class="relative ur vk wm">
+                    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                      class="absolute afa pga iha">
+                      <rect width="400" height="300" fill="#2a0f2a" />
+
+                      <path
+                        d="M80 60 C150 30 230 60 260 110 C290 160 250 220 190 240 C120 264 60 220 50 160 C42 112 30 80 80 60 Z"
+                        fill="#fda4af" />
+                      <path
+                        d="M80 60 C150 30 230 60 260 110 C290 160 250 220 190 240 C120 264 60 220 50 160 C42 112 30 80 80 60 Z"
+                        fill="none" stroke="#0f0517" stroke-width="3" transform="translate(10 12)" />
+
+                      <path
+                        d="M200 70 C270 50 340 90 350 150 C360 210 300 260 230 250 C170 242 150 190 165 140 C176 104 165 80 200 70 Z"
+                        fill="#7dd3fc" opacity="0.85" />
+                      <path
+                        d="M200 70 C270 50 340 90 350 150 C360 210 300 260 230 250 C170 242 150 190 165 140 C176 104 165 80 200 70 Z"
+                        fill="none" stroke="#0f0517" stroke-width="3" transform="translate(-8 10)" />
+
+                      <path d="M120 200 C160 180 200 200 205 230 C210 265 170 280 140 270 C110 260 100 220 120 200 Z"
+                        fill="#fcd34d" />
+
+                      <g fill="#f5efe6" opacity="0.85">
+                        <circle cx="60" cy="120" r="2" />
+                        <circle cx="72" cy="140" r="1.5" />
+                        <circle cx="330" cy="70" r="2.4" />
+                        <circle cx="350" cy="220" r="1.8" />
+                        <circle cx="300" cy="240" r="2" />
+                        <circle cx="95" cy="270" r="1.6" />
+                      </g>
+                    </svg>
+                  </div>
+
+                  <div class="relative ur vk wm">
+                    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"
+                      class="absolute afa pga iha">
+                      <rect width="400" height="300" fill="#0b1026" />
+                      <g fill="none" stroke="#e2e8f0" stroke-opacity="0.55" stroke-width="1.2">
+                        <ellipse cx="180" cy="150" rx="120" ry="90" transform="rotate(-12 180 150)" />
+                        <ellipse cx="186" cy="154" rx="98" ry="74" transform="rotate(-10 186 154)" />
+                        <ellipse cx="192" cy="158" rx="76" ry="58" transform="rotate(-8 192 158)" />
+                        <ellipse cx="198" cy="162" rx="54" ry="42" transform="rotate(-6 198 162)" />
+                        <ellipse cx="204" cy="166" rx="32" ry="26" transform="rotate(-4 204 166)" />
+                      </g>
+                      <circle cx="210" cy="170" r="14" fill="#f59e0b" />
+                      <path d="M280 60 A140 140 0 0 1 360 190" fill="none" stroke="#e2e8f0" stroke-width="6"
+                        stroke-linecap="round" />
+                      <g stroke="#f5efe6" stroke-width="2" stroke-linecap="round">
+                        <line x1="60" y1="60" x2="72" y2="50" />
+                        <line x1="80" y1="80" x2="94" y2="70" />
+                        <line x1="40" y1="100" x2="54" y2="94" />
+                        <line x1="320" y1="240" x2="334" y2="252" />
+                        <line x1="300" y1="260" x2="312" y2="272" />
+                        <line x1="350" y1="230" x2="364" y2="240" />
+                      </g>
+                      <path d="M60 240 L96 240 L78 208 Z" fill="#e2e8f0" opacity="0.9" />
+                    </svg>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex mga hda dda gd lu b xc gka">
+              <p class="gy dp uppercase lo cl">Service 04</p>
+              <h3 class="ria cu dp ko ph">Portfolios and galleries
+              </h3>
+              <p class="ria pca ky ye">Let the work speak. Fast galleries that frame
+                it properly.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article id="service-05" data-stack-card
+            class="group flex hda vk rz border gd ku cca m uc gb pk ib waa yaa la qc">
+            <div class="@container relative flex vr hda vk ku" aria-hidden="true">
+              <div class="flex kda bea kt bda gd ql tba">
+                <span class="flex bea kt bt">
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                  <span class="vp tt bg"></span>
+                </span>
+                <span
+                  class="qv flex ida hfa mga kt truncate tt ag sba qq se">glasshouse.events</span>
+              </div>
+              <div
+                class="relative mga vk l baa na vc ca">
+                <div class="flex kt rk uba yba">
+                  <span class="tq laa uppercase sh">Glasshouse</span>
+                  <span
+                    class="tt border ek uw dx pq dp">Jun
+                    18-20, 2027</span>
+                </div>
+                <div class="uba">
+                  <p class="hy uppercase th wf">Three nights &middot; One
+                    stage</p>
+                  <p class="uv er xy pm ko">Solstice Sessions
+                  </p>
+                  <div class="bw flex ct" x-data="eventCountdown">
+                    <div
+                      class="vm wm border ck uu rw ex jy">
+                      <p class="maa xq laa lt" x-text="d">000</p>
+                      <p class="sv mq uppercase lo or">days</p>
+                    </div>
+                    <div
+                      class="vm wm border ck uu rw ex jy">
+                      <p class="maa xq laa lt" x-text="h">00</p>
+                      <p class="sv mq uppercase lo or">hrs</p>
+                    </div>
+                    <div
+                      class="vm wm border ck uu rw ex jy">
+                      <p class="maa xq laa lt" x-text="m">00</p>
+                      <p class="sv mq uppercase lo or">min</p>
+                    </div>
+                    <div
+                      class="vm wm border ck uu rw ex jy">
+                      <p class="maa xq laa lt" x-text="s">00</p>
+                      <p class="sv mq uppercase lo or">sec</p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="absolute saa eda flex kt rk bz dda ck uba lx">
+                  <span class="truncate pq pr">Nova Rey &middot; Kite Theory &middot;
+                    Marrow</span>
+                  <span
+                    class="bea wm yl lm ly xw fx rq laa mn xf vs mb">Get
+                    tickets</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="flex mga hda dda gd lu b xc gka">
+              <p class="gy dp uppercase lo cl">Service 05</p>
+              <h3 class="ria cu dp ko ph">Venue and event sites</h3>
+              <p class="ria pca ky ye">Dates, lineups, tickets and directions.
+                Everything a guest needs.</p>
+            </div>
+          </article>
+
+          <div class="hidden pda nv oda" aria-hidden="true"></div>
+
+        </div>
+      </div>
+
+      <!-- Start Before/After Site Comparison -->
+      <div id="services-comparison"
+        class="tha grid pha tk um dda gd aia">
+        <div class="flex hda oha op">
+          <div>
+            <p class="eu dp uppercase lo cl">Before / After</p>
+            <h3 class="ria bu kea dp ko ph ay">If your
+              site already exists, I can improve it</h3>
+            <p class="tia ky hga ye au">Not every site needs to start from
+              zero. If yours still works but feels dated, slow, or wrong on phones, I fix it.</p>
+          </div>
+
+          <ul class="flex hda kha" aria-label="What changed in this rebuild">
+            <li class="jha flex kv mha oz jja yga">
+              <span
+                class="rga grid gha bea mg oz ku we aha ne">
+                <span class="iconify dha fm" aria-hidden="true"></span>
+              </span>
+              <span class="hga">
+                <span class="block te nt kb">
+                  Fixed 1024px layout
+                </span>
+                <span class="block cv bf">
+                  Responsive on every phone
+                </span>
+              </span>
+            </li>
+            <li class="jha flex kv mha oz jja yga">
+              <span
+                class="rga grid gha bea mg oz ku we aha ne">
+                <span class="iconify dha ap" aria-hidden="true"></span>
+              </span>
+              <span class="hga">
+                <span class="block te nt kb">Number buried in a
+                  banner</span>
+                <span class="block cv bf">Tap-to-call, always
+                  visible</span>
+              </span>
+            </li>
+            <li class="jha flex kv mha oz jja yga">
+              <span
+                class="rga grid gha bea mg oz ku we aha ne"><span
+                  class="iconify dha gm" aria-hidden="true"></span></span>
+              <span class="hga"><span
+                  class="block te nt kb">Keyword-stuffed
+                  pages</span><span class="block cv bf">Clean structure modern search engines
+                  read</span></span>
+            </li>
+            <li class="jha flex kv mha oz jja yga">
+              <span
+                class="rga grid gha bea mg oz ku we aha ne"><span
+                  class="iconify dha lg" aria-hidden="true"></span></span>
+              <span class="hga"><span
+                  class="block te nt kb">Heavy blocky colors &amp;
+                  hit
+                  counters</span><span class="block cv bf">Clean colors and Support for
+                  Assistive Technology</span></span>
+            </li>
+          </ul>
+
+          <p class="iga ue"> Drag the handle, or focus it and use the arrow keys. A typical small
+            business site from 2017, and the same site rebuilt in 2026. </p>
+        </div>
+
+        <div class="pp">
+          <figure class="diff xia yia gl vk rz border gd"
+            aria-label="Smith Family Dental Business site comparison">
+            <div class="zu" aria-hidden="true">
+              <div class="pga vk yca ln u">
+                <div
+                  class="flex kt rk xr tba xba pq baa">
+                  <span>Call now: (555) 010-2233</span>
+                  <span>Mon-Fri 9:00 - 17:00</span>
+                </div>
+                <div class="flex kt bz z tba lx">
+                  <span
+                    class="grid xx bea mg tt xr uq laa baa">SFD</span>
+                  <span>
+                    <span class="block ar laa lp en">Smith Family Dental</span>
+                    <span class="block pq italic on">Your Smile Is Our Passion!</span>
+                  </span>
+                </div>
+                <div
+                  class="flex cz ch mi xr tba fx qq baa underline">
+                  <span>Home</span><span>Services</span><span>About Us</span><span>Contact</span><span>Guestbook</span>
+                </div>
+                <div class="grid of ht aea">
+                  <div>
+                    <p class="yq laa sn">Welcome to Our Website!</p>
+                    <p class="wv qq jp">A family owned practice serving Springfield since
+                      1998. Browse our site to learn more.</p>
+                    <ul class="wv zaa ij nba qq en underline">
+                      <li>Click here for teeth whitening!!</li>
+                      <li>NEW!!! Zoom whitening now available</li>
+                      <li>Meet our friendly staff</li>
+                    </ul>
+                    <span
+                      class="aw jt ak eg bm gg dm y tba ex sq laa en">BOOK
+                      NOW!!!</span>
+                  </div>
+                  <div>
+                    <div class="zj hi hs">
+                      <p class="ds qw dx qq laa en">Opening
+                        Hours</p>
+                      <p class="qw xba hy kp">Mon-Fri: 9-5<br>Sat: 9-12<br>Sun:
+                        Closed</p>
+                    </div>
+                    <div class="zv zj hi hs iz jy">
+                      <p class="oq laa en">Visitors</p>
+                      <p
+                        class="tv jt xca qw zw maa sq uj fn">
+                        004217</p>
+                    </div>
+                  </div>
+                </div>
+                <p
+                  class="absolute saa eda fs tba gx jy oq on">
+                  &copy; 2017 Smith Family Dental. Best viewed in Internet Explorer at 1024x768.</p>
+                <span
+                  class="absolute gk mv tt pu tw cx qq dp baa">2017</span>
+              </div>
+            </div>
+            <div class="av" aria-hidden="true">
+              <div class="pga vk js naa in">
+                <div class="flex kt rk uba mx">
+                  <span class="flex kt dt">
+                    <span
+                      class="grid eq mg ej ro sq laa baa">S</span>
+                    <span class="iy dp ko">Smith Dental</span>
+                  </span>
+                  <span class="flex kt cz rq yn">
+                    <span>Services</span><span>Team</span><span>Reviews</span>
+                    <span class="tt ro tba fx dp baa">Book a
+                      visit</span>
+                  </span>
+                </div>
+                <div class="grid bd kt cz uba kw">
+                  <div>
+                    <span
+                      class="jv kt az tt sl sba bx pq cv mj"><span
+                        class="up tt ul"></span>Accepting new patients</span>
+                    <p class="zv er laa qm ko">Modern dentistry,
+                      gentle care.</p>
+                    <p class="xv tq jp zn">Same-week appointments,
+                      transparent pricing and a team that puts you at ease.</p>
+                    <div class="hba flex kaa ft">
+                      <span
+                        class="ej ro yw jx tq dp baa">Book
+                        a visit</span>
+                      <span
+                        class="ej border pi yw jx tq dp ao">Call
+                        (555) 010-2233</span>
+                    </div>
+                  </div>
+                  <div
+                    class="xm border oi yca mz t">
+                    <p class="wq vn">&#9733;&#9733;&#9733;&#9733;&#9733; <span
+                        class="qq yn">4.9 (212)</span></p>
+                    <p class="wv rq italic jp zn">&ldquo;Painless, quick and
+                      genuinely kind staff.&rdquo;</p>
+                    <p class="uv pq cv yn">- Dana R.</p>
+                    <p
+                      class="aw flex kt rk dda ni lw pq yn">
+                      <span class="flex kt az"><span
+                          class="up tt ul"></span>Open today</span><span>8:00 -
+                        18:00</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="kba ew grid fv bz nz">
+                  <span
+                    class="flex kt ct gj border oi yca tw kx"><span
+                      class="iconify ri cq bea dl"></span><span
+                      class="qq dp">Same-week visits</span></span>
+                  <span
+                    class="flex kt ct gj border oi yca tw kx"><span
+                      class="iconify ss cq bea dl"></span><span
+                      class="qq dp">Evening hours</span></span>
+                  <span
+                    class="flex kt ct gj border oi yca tw kx"><span
+                      class="iconify ti cq bea dl"></span><span
+                      class="qq dp">Downtown office</span></span>
+                </div>
+                <span
+                  class="absolute gk st tt ei tw cx qq dp baa">2026</span>
+              </div>
+            </div>
+            <div class="us" role="slider" tabindex="0" aria-hidden="true"></div>
+          </figure>
+        </div>
+      </div>
+      <!-- End Before/After Site Comparion -->
+
+      <!-- Start Extras -->
+      <div id="services-extras" class="tha dda gd aia">
+        <h3 class="bba bu kea dp ko ph ay">
+          Visual effects, generative art and interactive 3D
+        </h3>
+        <p class="tia tda ky hga ye au">
+          Extras like these are quoted separately and built to stay fast. Both demos below are running live on this page
+          &mdash; the 3D engine even loads only when you scroll here.
+        </p>
+
+        <div class="xia grid pha zm">
+          <div class="vk rz border gd ku">
+            <div class="flex kt rk mha bda gd kja yga">
+              <p class="maa gy uppercase lo bl">01 &middot; Generative art</p>
+              <div class="flex kt lha">
+                <span
+                  class="tt wg ija wga maa fy uppercase lo ue">Canvas
+                  2D</span>
+              </div>
+            </div>
+            <div id="tree-wrap" class="relative ur iha im rx vk"
+              style="background: linear-gradient(180deg, oklch(15% 0.02 260), oklch(70% 0.02 280));">
+              <canvas id="tree-canvas" class="block pga iha"></canvas>
+              <span
+                class="pointer-events-none absolute fda mda flex kt wh tt nu uga nja maa fy uppercase lo rr ai">
+                <span class="iconify hk cha qia" aria-hidden="true"></span>
+                <span>Click to regenerate</span>
+              </span>
+            </div>
+            <div class="dda gd kja pja">
+              <p class="pca dp ph">A procedurally generated random tree</p>
+              <p class="ria hga ye">May be Useful for sites related to nature. Grown from a
+                random seed with its own shape, palette and
+                wind. Click to generate a new one.</p>
+            </div>
+          </div>
+
+          <div id="gl-tile" class="vk rz border gd ku">
+            <div class="flex kt rk mha bda gd kja yga">
+              <p class="maa gy uppercase lo bl">02 &middot; Interactive 3D</p>
+              <span
+                class="tt wg ija wga maa fy uppercase lo ue">Three.js</span>
+            </div>
+            <div id="gl-stage" tabindex="0" role="group"
+              aria-label="Interactive 3D object. Drag or use the arrow keys to rotate it."
+              class="relative ur iha yu vk c qt ad pa ja fd">
+              <div
+                class="pointer-events-none absolute wu mda oga hia wh tt nu nea"
+                aria-hidden="true"></div>
+              <div id="gl-loader"
+                class="gl-shimmer absolute afa uja grid mg ll sg ws">
+                <div class="flex hda kt mha mja jy">
+                  <span data-gl-spinner
+                    class="fha tr tt ada id df wb"></span>
+                  <span data-gl-loader-text class="iga we">Loading the 3D engine only when you
+                    reach this part...</span>
+                </div>
+              </div>
+              <span id="gl-hint"
+                class="pointer-events-none absolute fda mda uja wh tt nu uga nja maa fy uppercase lo rr lba ai sg ws">Drag
+                to spin</span>
+            </div>
+            <div class="flex hda mha dda gd kja pja">
+              <div class="flex kaa kt lha">
+                <span class="qia gy dp uppercase lo ue">Shape</span>
+                <div role="group" aria-label="Choose a shape" class="flex oea">
+                  <button type="button" data-shape="lighthouse" aria-pressed="true" disabled
+                    class="gfa pz border hd jja iga dp ye uh mc gf ha ua ya ad sa ja">Lighthouse
+                    Scene</button>
+                  <button type="button" data-shape="caset" aria-pressed="false" disabled
+                    class="gfa pz border hd jja iga dp ye uh mc gf ha ua ya ad sa ja">Audio
+                    Caset</button>
+                  <button type="button" data-shape="camera" aria-pressed="false" disabled
+                    class="gfa pz border hd jja iga dp ye uh mc gf ha ua ya ad sa ja">Camera</button>
+                </div>
+              </div>
+              <p class="hga ye">Real-time materials, lighting and reflections &mdash; the same
+                treatment your product, venue or artwork can get.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- End Extras -->
+
+      <p class="sha bba ky gga we">
+        Have a Project in mind?
+        <a href="#contact"
+          class="dp qg ug qk zc sa ka">
+          Tell me about it
+        </a>
+        and I should reply within 6 hours with next steps and costs.
+      </p>
+    </section>
+    <!-- End Services Section -->
+
+    <!-- Start Pricing Section -->
+    <section id="pricing" tabindex="-1"
+      class="kfa dba dda gd kja aia wha cga sda qda"
+      aria-labelledby="pricing-heading">
+      <p class="eu dp uppercase lo cl">Pricing</p>
+      <h2 id="pricing-heading"
+        class="fu dp ria bba bu ko ph">
+        How pricing works
+      </h2>
+      <p class="cu tia tda ky ye">
+        Everything that makes a site good is already included. Small additions are almost free. Only the things
+        that take more effort and time are the ones that cost.
+      </p>
+
+      <div class="sha grid qha zm eca">
+        <div>
+          <p class="flex kt lha hga dp uppercase lo lj">
+            <span class="iconify bc xt"></span>
+            Included in every site
+          </p>
+          <ul class="uia dy pca af">
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              Pages that open fast and work properly on phones and desktop with a mobile-first design approach.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              Setup so Web Crawlers find it and show it properly.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              Standard Transitions and Entrance Animations.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              The small details: menu, buttons, basic interactivity.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              Support for Assistive Technology.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt tl"></span>
+              Small changes you ask for along the way.
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="du dp uppercase lo ue">
+            What adds to the price
+          </p>
+          <p class="sia hga ye">
+            Bigger pieces take more time and effort
+          </p>
+          <ul class="uia dy pca ye">
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              Designing the site specifically for your brand.
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              Additional Animations/Transitions like one that plays as you scroll
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              Interactive content and additional media
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              Marketing Strategy and Content designed from scratch
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              More pages, content in different languages or different themes(light, dark, others&hellip;)
+            </li>
+            <li class="flex pea">
+              <span class="sga cea bea tt cg"></span>
+              Media I have to make from scratch (logo, icons, banner, preview image, etc&hellip;).
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cba tha">
+        <p class="hga dp uppercase lo ue">
+          What things tend to cost
+        </p>
+        <ul class="uia gda kd">
+          <li class="grid ce nm nha pja ed">
+            <span class="cu dp ph">$5-15</span>
+            <div>
+              <p class="pca dp ph">Simple site</p>
+              <p class="pca we">A standard layout. Usually done in less than 3 days.</p>
+            </div>
+          </li>
+          <li class="grid ce nm nha pja ed">
+            <span class="cu dp ph">$15-30</span>
+            <div>
+              <p class="pca dp ph">Site with custom pieces</p>
+              <p class="pca we">Designed for the brand with additional animations, media and
+                interactivity.</p>
+            </div>
+          </li>
+          <li class="grid ce nm nha pja ed">
+            <span class="cu dp ph">$30-80</span>
+            <div>
+              <p class="pca dp ph">More work</p>
+              <p class="pca we">Complex Animations/Transitions, More interactivity, pages,
+                languages, themes.</p>
+            </div>
+          </li>
+          <li class="grid ce nm nha pja ed">
+            <span class="cu dp ph">$80+</span>
+            <div>
+              <p class="pca dp ph">Big project</p>
+              <p class="pca we">Heavy Animations/Transitions, more pages, media
+                made from scratch and support for more languages</p>
+            </div>
+          </li>
+        </ul>
+        <p class="uia du we">
+          Few projects go past $60. A site counts as big when
+          it takes heavy work, whatever the page count.
+        </p>
+      </div>
+
+      <div class="sha ut sy ku hka cm">
+        <p class="cu dp uppercase lo ue">Note on Media</p>
+        <ul class="tia kca hga ye">
+          <li>If you have photos, logo, and icons ready, no change.</li>
+          <li>If you don't, stock images add a little to the total.</li>
+          <li>If you want me to design icons, a logo, a banner, or the preview image from scratch, that adds up more.
+          </li>
+        </ul>
+      </div>
+
+      <p class="sha bba ky gga we">
+        These prices are lower than a studio's. Simple sites are done in less than 3 days, more complex ones are
+        finished in less than a week and very complex and heavy sites are usually finished in less than 2-3 weeks.
+        <a href="#contact"
+          class="dp qg ug qk zc sa ka">
+          Tell me what you need
+        </a>
+        and I'll tell you what it costs and how much it will take.
+      </p>
+    </section>
+    <!-- End Pricing Section -->
+
+    <!-- Start FAQ Section -->
+    <section id="faq" tabindex="-1"
+      class="kfa dba vt dda gd kja aia wha cga sda qda"
+      aria-labelledby="faq-heading">
+      <!-- Section Heading -->
+      <p class="eu dp lo cl">
+        FAQ
+      </p>
+      <h2 id="faq-heading" class="fu ria bu dp ko ph">
+        Any Questions? <span class="cl">Answers here</span>
+      </h2>
+
+      <div class="wia cba mca vfa zt">
+        <!-- Start FAQ Item -->
+        <div data-reveal class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                01
+              </span>
+              <h3 class="mga pca dp ko ph">
+                How long does it take?
+              </h3>
+              <span aria-hidden="true"
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              A simple standard site usually takes 2-3 days. Custom Sites are typically
+              finished in under a week, and heavy projects in 2-3 weeks.
+              I always give you a time range before starting.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+
+        <div data-reveal style="--reveal-delay:60ms"
+          class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                02
+              </span>
+              <h3 class="mga pca dp ko ph">
+                What is the difference between a standard site and custom site?
+              </h3>
+              <span
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              A standard site is the kind of site that is built following the latest standards, it's design fits any
+              brand and it is a good start for people that just want to get a cheap website fast.
+              But a custom site, is different, it is built specifically for your brand, its the kind of site any visitor
+              actually remembers and the one that will distinguish you from anything else. Building a custom site takes
+              longer and is more expensive.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+
+        <!-- Start FAQ Item -->
+        <div data-reveal style="--reveal-delay:120ms"
+          class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                03
+              </span>
+              <h3 class="mga pca dp ko ph">
+                How do I pay?
+              </h3>
+              <span
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              Cryptocurrency only: Bitcoin (BTC) or Ethereum (ETH), Bitcoin preferred. The network fee is separate and
+              paid on top of the price shown.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+
+        <!-- Start FAQ Item -->
+        <div data-reveal style="--reveal-delay:180ms"
+          class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                04
+              </span>
+              <h3 class="mga pca dp ko ph">
+                What is delivered?
+              </h3>
+              <span
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              Two .zip files: the built site (HTML, CSS, JS, and assets) and its source code, including a README.md with
+              useful information for other developers.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+
+        <!-- Start FAQ Item -->
+        <div data-reveal style="--reveal-delay:240ms"
+          class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                05
+              </span>
+              <h3 class="mga pca dp ko ph">
+                What if I don't like it?
+              </h3>
+              <span
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              I show you progress while I build, not only at the end, and I change whatever looks wrong to you. Less
+              than 24 hours after
+              delivery, new requests are priced separately at a 50% discount.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+
+        <!-- Start FAQ Item -->
+        <div data-reveal style="--reveal-delay:300ms"
+          class="vk rz border gd ku dca">
+          <details class="group" name="faq">
+            <summary
+              class="flex im aba kt mha kja qja uh he ad pa ja iea bga ega da">
+              <span
+                class="grid gha bea mg oz ci iga laa bl aha ng ica">
+                06
+              </span>
+              <h3 class="mga pca dp ko ph">
+                What about hosting and the domain?
+              </h3>
+              <span
+                class="iconify dh dha bea ue na uc db de ob hca"></span>
+            </summary>
+            <div
+              class="dda gd kja bja dja du sk ye xu bga yfa cn">
+              You set both up yourself. I don't provide hosting, manage it, or troubleshoot it.
+            </div>
+          </details>
+        </div>
+        <!-- End FAQ Item -->
+      </div>
+    </section>
+    <!-- End FAQ Section -->
+
+
+    <!-- Start Contact Section -->
+    <section id="contact" tabindex="-1"
+      class="kfa dba dda gd kja aia wha cga sda qda"
+      aria-labelledby="contact-heading">
+      <p class="eu dp uppercase lo cl">Contact</p>
+      <h2 id="contact-heading"
+        class="fu ria bba bu dp ko ph">
+        Start with what you can
+      </h2>
+      <p class="cu tia tda ky ye">
+        Answer what you can below and the page drafts a message for you. I'll read it, reply
+        with questions, and we'll go from there.
+      </p>
+
+      <form x-data="contactForm" @submit.prevent class="sha grid nga pc vaa">
+        <div class="tda nca">
+          <div>
+            <label for="contact-name" class="block pca cv ph">Business/Site name</label>
+            <input id="contact-name" x-model="name" type="text" placeholder="e.g. Acme" required
+              autocomplete="organization" aria-describedby="contact-name-hint"
+              class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz" />
+            <p id="contact-name-hint" class="sga du ue">What it's called, or what you're
+              thinking of calling it.</p>
+          </div>
+          <div>
+            <label for="contact-purpose" class="block pca cv ph">
+              What is the purpose of this site?
+            </label>
+            <textarea id="contact-purpose" x-model="purpose" rows="2" required
+              placeholder="e.g. To sell [some product], or to teach [something]" aria-describedby="contact-purpose-hint"
+              class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz"></textarea>
+            <p id="contact-purpose-hint" class="sga du ue">
+              If it's a business, what you sell or offer. If it's another kind
+              of site, whatever you think fits.</p>
+          </div>
+          <div>
+            <label for="contact-action" class="block pca cv ph">
+              What should visitors do?
+            </label>
+            <input id="contact-action" x-model="action" type="text" required
+              placeholder="e.g. Call/Contact, book a visit, buy a product" aria-describedby="contact-action-hint"
+              class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz" />
+            <p id="contact-action-hint" class="sga du ue">Call, fill a form, buy, read,
+              whatever.</p>
+          </div>
+          <div>
+            <label for="contact-why" class="block pca cv ph">
+              Why do you need a site? <span class="dv se">(optional)</span>
+            </label>
+            <textarea id="contact-why" x-model="why" rows="2" aria-describedby="contact-why-hint"
+              class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz"></textarea>
+            <p id="contact-why-hint" class="sga du ue">
+              Whatever the real reason is. This helps me
+              design the marketing/content strategy.</p>
+          </div>
+          <div class="grid oha zm">
+            <div>
+              <label for="contact-deadline" class="block pca cv ph">
+                Deadline <span class="dv se">(optional)</span>
+              </label>
+              <input id="contact-deadline" x-model="deadline" type="text" placeholder="e.g. 3 weeks"
+                aria-describedby="contact-deadline-hint"
+                class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz" />
+              <p id="contact-deadline-hint" class="sga du ue">If you have one, put it
+                here. I'll
+                tell you if I can do it in time.</p>
+            </div>
+            <div>
+              <label for="contact-budget" class="block pca cv ph">
+                Budget <span class="dv se">(optional)</span>
+              </label>
+              <input id="contact-budget" x-model="budget" type="text" placeholder="e.g. 100 USD"
+                aria-describedby="contact-budget-hint"
+                class="sga block iha oz border hd ku jja oja oca ph oa ad sa ja xz" />
+              <p id="contact-budget-hint" class="sga du ue">Helps me tell you how much I
+                can do
+                with your budget.</p>
+            </div>
+          </div>
+          <fieldset class="dda gd eja">
+            <legend class="pca cv">
+              Might your site need any of these? <span class="dv se">(optional)</span>
+            </legend>
+            <div class="tia grid pea zm">
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope"
+                  value="Animations that play as you scroll or similar transitions."
+                  class="ria dha bea vg ad sa ja" />
+                Animations that play as you scroll or similar transitions
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Displaying of Additional Media like video or audio."
+                  class="ria dha bea vg ad sa ja" />
+                Displaying of additional media like video or audio
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Additional Interactive Animations."
+                  class="ria dha bea vg ad sa ja" />
+                Additional interactive animations
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Support for different languages."
+                  class="ria dha bea vg ad sa ja" />
+                Support for different languages
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Displaying of Images/GIFs."
+                  class="ria dha bea vg ad sa ja" />
+                Displaying of images/GIFs
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Support for switching between themes."
+                  class="ria dha bea vg ad sa ja" />
+                Support for switching between themes (light, dark, others...)
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Support for printing."
+                  class="ria dha bea vg ad sa ja" />
+                Support for printing (CTRL+P on most browsers to print to PDF or paper)
+              </label>
+              <label class="flex kv lha pca af">
+                <input type="checkbox" x-model="scope" value="Displaying of 3D assets"
+                  class="ria dha bea vg ad sa ja" />
+                Displaying of 3D assets
+              </label>
+            </div>
+          </fieldset>
+          <div class="dda gd eja">
+            <div class="flex kt rk mha">
+              <p id="send-hint" class="hga ye">
+                <span x-show="isValid">Both buttons open a draft you can read and edit before sending. Nothing is stored
+                  or sent from this page.</span>
+                <span x-show="!isValid" x-cloak class="oh">Add <span x-text="missingText"></span> to
+                  enable sending.</span>
+              </p>
+              <span class="bea maa iga ue" x-text="filledCount + '/3'"></span>
+            </div>
+            <div class="sia zja vk tt ag" role="progressbar"
+              :aria-valuenow="filledCount" aria-valuemin="0" aria-valuemax="3" aria-label="Required fields completed">
+              <div class="pga tt xb uc"
+                :class="isValid ? 'bg-emerald-400' : 'bg-indigo-400'" :style="'width:' + (filledCount / 3) * 100 + '%'">
+              </div>
+            </div>
+            <div class="uia flex kaa mha">
+              <a :href="isValid ? waLink : null" :aria-disabled="!isValid" :tabindex="isValid ? null : -1"
+                :class="!isValid && 'pointer-events-none opacity-50'" target="_blank" rel="noopener"
+                aria-describedby="send-hint"
+                class="jv xda kt lha pz as kja yga hga dp hn cca va sc kg ok ad sa qa">
+                <span class="iconify tp fea bea" aria-hidden="true"></span>
+                Send via WhatsApp
+              </a>
+              <a :href="isValid ? mailLink : null" :aria-disabled="!isValid" :tabindex="isValid ? null : -1"
+                :class="!isValid && 'pointer-events-none opacity-50'" aria-describedby="send-hint"
+                class="jv xda kt lha pz border hd kja yga hga dp ph va sc cd ad sa ja">
+                <span class="iconify xo fea bea" aria-hidden="true"></span>
+                Send via email
+              </a>
+
+              <button type="button" @click="showPreview = !showPreview" :aria-expanded="showPreview"
+                class="jv xda kt lha pz jja yga hga dp ye border hd va sc cd dd ad sa ja">
+                <span class="iconify fea bea ts" :class="showPreview ? 'carbon--view-off' : 'carbon--view'"
+                  aria-hidden="true"></span>
+                  <span class="hidden ui ts" aria-hidden="true"></span>
+                <span x-text="showPreview ? 'Hide draft' : 'Preview draft'"></span>
+              </button>
+            </div>
+            <div x-show="showPreview" x-collapse x-cloak>
+              <div class="relative tia oz border hd ku fka">
+                <pre class="zf yha maa iga sk af"
+                  x-text="message"></pre>
+                <button type="button" @click="copy()"
+                  class="absolute lfa eia jv kt oea pz border hd lu ija nja iga dp af uh wd ad sa ja">
+                  <span class="iconify eea" :class="copied ? 'carbon--checkmark' : 'carbon--copy'"
+                    aria-hidden="true"></span>
+                  <span x-text="copied ? 'Copied' : 'Copy'"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <aside data-reveal class="ot ye bfa ky">
+          <p class="cu dp uppercase lo ue">What happens after</p>
+          <ol class="tia lca">
+            <li class="flex pea">
+              <span class="rga hga se">01</span>
+              <span>I read the message, usually the same day.</span>
+            </li>
+            <li class="flex pea">
+              <span class="rga hga se">02</span>
+              <span>I reply with questions and a rough range.</span>
+            </li>
+            <li class="flex pea">
+              <span class="rga hga se">03</span>
+              <span>Once we agree on the content, I start building and send
+                you screenshots as the page comes together. If something looks wrong to you, I change it.</span>
+            </li>
+            <li class="flex pea">
+              <span class="rga hga se">04</span>
+              <span>When I finish I'll send you two screen recordings showing the live website on laptop and
+                phone, both with the Chrome browser.</span>
+            </li>
+            <li class="flex pea">
+              <span class="rga hga se">05</span>
+              <span>For payment I'll send you my crypto wallet address. You can pay in Bitcoin or Ethereum.</span>
+            </li>
+            <li class="flex pea">
+              <span class="rga hga se">06</span>
+              <span>After payment I'll send two .zip files: the built site and its source code.</span>
+            </li>
+          </ol>
+          <p class="wia hga ue">
+            Prefer to skip the form? Message me on
+            <a href="https://wa.me/5354487924" target="_blank" rel="noopener"
+              class="underline tg dd ad sa ja">
+              WhatsApp
+            </a>,
+            <a href="https://t.me/lof310" target="_blank" rel="noopener"
+              class="underline tg dd ad sa ja">
+              Telegram
+            </a>
+            or email
+            <a href="mailto:lof310w@gmail.com"
+              class="underline tg dd ad sa ja">
+              lof310w@gmail.com
+            </a>
+          </p>
+        </aside>
+      </form>
+    </section>
+    <!-- End Contact Section -->
+  </main>
+  <!-- End Main Content -->
+
+  <!-- Start Site footer -->
+  <footer class="dda gd cia du ye">
+    <div class="kfa dba kja cga grid nga zm ub">
+      <div>
+        <p class="oca dp ph">Leinier Orama</p>
+        <p class="sia uda ky">
+          Independent web developer. I design and build websites for people who need one done well.
+        </p>
+      </div>
+
+      <div>
+        <p class="iga dp uppercase lo ue">Get in touch</p>
+        <ul class="tia kca">
+          <li>
+            <a href="https://wa.me/5354487924" target="_blank" rel="noopener"
+              class="dd ad sa ja">
+              WhatsApp: +53 54487924
+            </a>
+          </li>
+          <li>
+            <a href="https://t.me/lof310" target="_blank" rel="noopener"
+              class="dd ad sa ja">
+              Telegram: @lof310
+            </a>
+          </li>
+          <li>
+            <a href="mailto:lof310w@gmail.com"
+              class="dd ad sa ja">
+              Email: lof310w@gmail.com
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="iga dp uppercase lo ue">Site</p>
+        <ul class="tia kca">
+          <li><a href="#services"
+              class="dd ad sa ja">Services</a>
+          </li>
+          <li><a href="#pricing"
+              class="dd ad sa ja">Pricing</a>
+          </li>
+          <li><a href="#faq"
+              class="dd ad sa ja">FAQ</a>
+          </li>
+          <li><a href="#contact"
+              class="dd ad sa ja">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="kfa sha dba kja cga">
+      <div
+        class="flex hda mha dda gd fja zx yk og">
+        <p class="ky">&copy; <span id="year">2026</span> Leinier Orama. This site is its own demo &mdash; built
+          the way I&rsquo;d build yours.</p>
+        <a href="#top"
+          class="jv kt oea dd ad sa ja">
+          Back to top
+          <span class="iconify qi eea" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <!-- End Site Footer -->
+
+  <!-- Start Mobile CTA -->
+  <div id="mobile-cta" class="fixed saa eda xja fca" inert aria-hidden="true">
+    <div class="kfa dba kja cja o">
+      <div
+        class="flex kt mha rz border gd ml fka uz xk ai">
+        <div class="hfa mga">
+          <p class="hga dp ph">Sites from $5</p>
+          <p class="iga we">Delivered in days, not months</p>
+        </div>
+        <a href="#contact"
+          class="jv wda bea kt oea pz ro kja oja hga dp baa va sc qf ad sa ia">
+          Start yours
+          <span class="iconify ef dha" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+  <!-- End Mobile CTA -->
+
+  <script>
+    // ===== Letter Stagger Animation =====
+    document.querySelectorAll("[data-loop]").forEach(function (el) {
+      var content = el.querySelector("[data-loop-content]");
+      if (!content) return;
+      var copy = content.cloneNode(true);
+      copy.setAttribute("aria-hidden", "true");
+      el.appendChild(copy);
+      var animation = el.getAttribute("data-animation");
+      if (animation) el.style.animation = animation;
+    });
+
+    var stagger = document.querySelector("[data-letter-stagger]");
+    if (stagger) {
+      var raw = stagger.textContent || "";
+      stagger.textContent = "";
+      var letterIndex = 0;
+      raw.split(" ").forEach(function (word, wi) {
+        if (wi > 0) stagger.appendChild(document.createTextNode(" "));
+        for (var i = 0; i < word.length; i++) {
+          var span = document.createElement("span");
+          span.className = "letter-stagger";
+          span.style.setProperty("--i", letterIndex);
+          span.textContent = word[i];
+          stagger.appendChild(span);
+          letterIndex++;
+        }
+      });
+    }
+
+    // ===== Scrollspy =====
+    const navLinks = [...document.querySelectorAll("#navbar-menu a.nav-link")];
+    const spySections = navLinks
+      .map((a) => document.querySelector(a.getAttribute("href")))
+      .filter(Boolean);
+    if ("IntersectionObserver" in window && navLinks.length && spySections.length) {
+      const visible = new Set();
+      const setCurrent = () => {
+        const current = spySections.find((s) => visible.has(s.id));
+        navLinks.forEach((a) => {
+          if (current && a.getAttribute("href") === `#${current.id}`) {
+            a.setAttribute("aria-current", "true");
+          } else {
+            a.removeAttribute("aria-current");
+          }
+        });
+      };
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) =>
+            e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)
+          );
+          setCurrent();
+        },
+        {rootMargin: "-40% 0px -55% 0px"}
+      );
+      spySections.forEach((s) => spy.observe(s));
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const cards = Array.from(document.querySelectorAll('[data-stack-card]'));
+      const links = Array.from(document.querySelectorAll('[data-service-link]'));
+      if (!cards.length) return;
+
+      const deck = cards[0].parentElement;
+      const lg = window.matchMedia('(min-width: 1024px)');
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const isLg = () => lg.matches;
+
+      const CFG = {
+        stickyTop: 128,
+        mobileTop: 8,
+        epsilon: 2,
+        maxDepth: 3,
+        dimPerLevel: 0.07,
+        liftPerLevel: 14,
+        zPerLevel: 40,
+        tiltPerLevel: 1.6,
+        scalePerLevel: 0.035,
+        perspective: 1200,
+      };
+
+      const clamp01 = (n) => (n < 0 ? 0 : n > 1 ? 1 : n);
+
+      let vh = window.innerHeight;
+      let pins = [];
+      let travel = 1;
+
+      const measure = () => {
+        vh = window.innerHeight;
+        const sy = window.scrollY;
+        const offset = isLg() ? CFG.stickyTop : CFG.mobileTop;
+        if (!deck) return;
+        const gap = parseFloat(getComputedStyle(deck).rowGap) || 0;
+        let top = deck.getBoundingClientRect().top + sy;
+        pins = cards.map((card) => {
+          const pin = top - offset;
+          top += card.offsetHeight + gap;
+          return pin;
+        });
+        travel = Math.max(1, vh - CFG.stickyTop);
+        cards.forEach((c) => {
+          c.style.scrollMarginTop = `${offset}px`;
+        });
+      };
+
+      let activeId = null;
+      const setActive = (id) => {
+        if (id === activeId) return;
+        activeId = id;
+        links.forEach((l) => {
+          const on = l.dataset.serviceLink === id;
+          l.classList.toggle('is-active', on);
+          if (on) l.setAttribute('aria-current', 'location');
+          else l.removeAttribute('aria-current');
+        });
+      };
+
+      const lastDepth = cards.map(() => -1);
+      const lastFilter = cards.map(() => '');
+      const clearCard = (i) => {
+        lastDepth[i] = -1;
+        lastFilter[i] = '';
+        cards[i].style.transform = '';
+        cards[i].style.filter = '';
+      };
+
+      const stackFrame = (sy) => {
+        if (!cards.length || !pins.length) return;
+        const animate = isLg() && !reduced.matches;
+        const arrival = cards.map((_, j) =>
+          j === 0 ? 1 : clamp01((sy - (pins[j] - travel)) / travel)
+        );
+
+        let id = cards[0].id;
+        cards.forEach((c, i) => {
+          if (sy >= pins[i] - CFG.epsilon) id = c.id;
+        });
+        setActive(id);
+
+        cards.forEach((card, i) => {
+          if (!animate) {
+            if (lastDepth[i] !== -1 || lastFilter[i]) clearCard(i);
+            return;
+          }
+          let depth = 0;
+          for (let j = i + 1; j < cards.length; j++) {
+            const t = arrival[j];
+            depth += t * (2 - t);
+          }
+          depth = Math.min(depth, CFG.maxDepth);
+
+          const dim = 1 - depth * CFG.dimPerLevel;
+          const filter = dim < 0.999 ? `brightness(${dim.toFixed(3)})` : '';
+          if (filter !== lastFilter[i]) {
+            lastFilter[i] = filter;
+            card.style.filter = filter;
+          }
+
+          if (Math.abs(depth - lastDepth[i]) < 0.001) return;
+          lastDepth[i] = depth;
+          if (depth < 0.001) {
+            card.style.transform = '';
+            return;
+          }
+          const lift = (-depth * CFG.liftPerLevel).toFixed(2);
+          const z = (-depth * CFG.zPerLevel).toFixed(2);
+          const tilt = (-depth * CFG.tiltPerLevel).toFixed(3);
+          const scale = (1 - depth * CFG.scalePerLevel).toFixed(4);
+          card.style.transform =
+            `perspective(${CFG.perspective}px) translate3d(0, ${lift}px, ${z}px) rotateX(${tilt}deg) scale(${scale})`;
+        });
+      };
+
+      let ticking = false;
+      const onScroll = () => {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(() => {
+          ticking = false;
+          stackFrame(window.scrollY);
+        });
+      };
+
+      const getDocTop = (el) => {
+        const saved = {
+          position: el.style.position,
+          top: el.style.top,
+          transform: el.style.transform,
+        };
+        el.style.position = 'static';
+        el.style.top = 'auto';
+        el.style.transform = 'none';
+        const top = el.getBoundingClientRect().top + window.scrollY;
+        el.style.position = saved.position;
+        el.style.top = saved.top;
+        el.style.transform = saved.transform;
+        return top;
+      };
+
+      links.forEach((l) => {
+        l.addEventListener('click', (e) => {
+          const href = l.getAttribute('href');
+          if (!href || !href.startsWith('#')) return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          const offset = isLg() ? CFG.stickyTop : CFG.mobileTop;
+          const y = Math.max(0, getDocTop(target) - offset);
+          window.scrollTo({top: y, behavior: reduced.matches ? 'auto' : 'smooth'});
+        });
+      });
+
+      window.addEventListener('scroll', onScroll, {passive: true});
+      window.addEventListener('resize', () => {
+        measure();
+        stackFrame(window.scrollY);
+      }, {passive: true});
+      window.addEventListener('load', measure, {passive: true});
+      if (deck && typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(() => {
+          measure();
+          stackFrame(window.scrollY);
+        }).observe(deck);
+      }
+      if (typeof lg.addEventListener === 'function') {
+        lg.addEventListener('change', () => {
+          measure();
+          stackFrame(window.scrollY);
+        });
+      }
+
+      measure();
+      stackFrame(window.scrollY);
+    });
+  </script>
+</body>
+
+</html>
